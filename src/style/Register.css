@@ -1,0 +1,138 @@
+.register-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: url("../assets/BG_Register.jpg") center/cover no-repeat;
+}
+
+.register-box {
+  background: #181A1CD6;
+  padding: 40px;
+  border-radius: 20px;
+  width: 350px;;
+  color: white;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+p {
+  text-align: center;
+  color: #94a3b8;
+  margin-bottom: 20px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border-radius: 100px;
+  border: 1px solid #475569;
+  background-color: transparent;
+  color: white;
+  outline: none;
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field .toggle-eye {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.btn-register {
+  width: 100%;
+  padding: 12px;
+  background: #3D4142;
+  border: none;
+  border-radius: 100px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-register:hover {
+  opacity: 0.9;
+  background-color: #2563eb;
+}
+
+.divider {
+  text-align: center;
+  margin: 16px 0;
+  color: #94a3b8;
+}
+
+.btn-google {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  border: 1px solid #94a3b8;
+  border-radius: 100px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-google:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.links {
+  text-align: left;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.links a {
+  color: #60a5fa;
+  text-decoration: none;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .login-box {
+    width: 90%;
+    padding: 28px 22px;
+  }
+  .logo {
+    font-size: 22px;
+  }
+  .btn-login, .btn-google {
+    padding: 10px;
+  }
+}

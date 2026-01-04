@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap');
+
+body {
+  background-color: #2F3334;
+  color: white;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}

@@ -1,0 +1,43 @@
+.continue-card {
+  position: relative;
+  width: 302px;
+  height: 162px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  margin-top: 25px;
+}
+
+.continue-card:hover {
+  transform: scale(1.05);
+}
+
+.continue-poster {
+  width: 302px;
+  height: 162px;
+  gap: 10px;
+  display: block;
+}
+
+.continue-info {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.45);
+  color: white;
+  font-size: 14px;
+}
+
+.movie-title {
+  font-weight: bold;
+  font-family: 'Lato', sans-serif;
+}
+
+.movie-rating {
+  font-size: 13px;
+}

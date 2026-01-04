@@ -1,0 +1,216 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  gap: 8px; 
+  font-size: 28px;
+  font-weight: 700;
+  color: white;
+}
+
+body {
+  font-family: "Londrina", sans-serif;
+  color: white;
+}
+
+
+.login-page {
+  height: 100vh;
+  background-image: url("../assets/BG_CINEMA.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  background: #181A1CD6;
+  backdrop-filter: blur(12px);
+  padding: 40px;
+  border-radius: 16px;
+  width: 400px;
+  text-align: left;
+  color: #e2e8f0;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.logo {
+  text-align: center;
+  font-weight: 700;
+  font-size: 24px;
+  color: white;
+  margin-bottom: 16px;
+}
+
+.login-box h2 {
+  font-size: 22px;
+  text-align: center;
+}
+
+.login-box p {
+  font-size: 14px;
+  color: #cbd5e1;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+form label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color:white;
+}
+
+form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border-radius: 200px;
+  border: 1px solid #475569;
+  background-color: transparent;
+  color: white;
+  outline: none;
+}
+
+form input::placeholder {
+  color: #9ca3af;
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field .toggle-eye {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: #f4f5f7;
+  cursor: pointer;
+}
+
+.toggle-eye {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 1.1rem;
+  color: #aaa;
+  transition: 0.2s;
+}
+
+.toggle-eye:hover {
+  color: white;
+}
+
+.links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.links a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.links a:hover {
+  color: #94a3b8;
+}
+
+.links a:visited {
+  color: white;
+}
+
+.links strong {
+  font-weight: 600;
+}
+
+.btn-login {
+  width: 100%;
+  background-color: #393c42;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 200px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-login:hover {
+  background-color: #2563eb;
+}
+
+.divider {
+  text-align: center;
+  color: #94a3b8;
+  margin: 18px 0;
+  position: relative;
+}
+
+.divider::before,
+.divider::after {
+  content: none;
+  position: absolute;
+  top: 50%;
+  width: 35%;
+  height: 1px;
+  background: #475569;
+}
+
+.divider::before {
+  left: 0;
+}
+
+.divider::after {
+  right: 0;
+}
+
+.btn-google {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #aaa;
+  color: white;
+  padding: 0.7rem;
+  border-radius: 200px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s;
+}
+
+.btn-google:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.google-icon {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 480px) {
+  .login-box {
+    width: 90%;
+    padding: 28px 22px;
+  }
+  .logo {
+    font-size: 22px;
+  }
+  .btn-login, .btn-google {
+    padding: 10px;
+  }
+}

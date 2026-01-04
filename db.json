@@ -1,0 +1,220 @@
+{
+  "ContinueWatching": [
+    {
+      "image": "https://www.themoviedb.org/t/p/w1280/6RoDCnS2JrhwjCBantNt3WR5i3a.jpg",
+      "title": "All Of Us Are Dead",
+      "rating": "4,6/5",
+      "progress": 45
+    },
+    {
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_face/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+      "title": "The Batman",
+      "rating": "4,2/5",
+      "progress": 60
+    },
+    {
+      "image": "https://www.themoviedb.org/t/p/w1280/th4E1yqsE8DGpAseLiUrI60Hf8V.jpg",
+      "title": "Don't Look Up",
+      "rating": "4,5/5",
+      "progress": 30
+    },
+    {
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_face/130H1gap9lFfiTF9iDrqNIkFvC9.jpgpublic/Posters/23.png",
+      "title": "A Man Called Otto",
+      "rating": "4,4/5",
+      "progress": 70
+    },
+    {
+      "id": "bda2",
+      "title": "TEST MOVIE",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_face/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
+      "rating": "4.5/5",
+      "progress": 10,
+      "trailer": "https://www.youtube.com/embed/d96cjJhvlMA"
+    }
+  ],
+  "topMovies": [
+    {
+      "id": 1,
+      "title": "Guardian of the Galaxy",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_face/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
+      "age": "13+",
+      "genres": [
+        "Superhero"
+      ],
+      "trailer": "https://www.youtube.com/embed/d96cjJhvlMA",
+      "description": "Brash space adventurer Peter Quill (Chris Pratt) finds himself the quarry of relentless bounty hunters after he steals an orb coveted by Ronan, a powerful villain. To evade Ronan, Quill is forced into an uneasy truce with four disparate misfits: gun-toting Rocket Raccoon, treelike-humanoid Groot, enigmatic Gamora, and vengeance-driven Drax the Destroyer. But when he discovers the orb's true power and the cosmic threat it poses, Quill must rally his ragtag group to save the universe."
+    },
+    {
+      "id": 2,
+      "title": "Suzume",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_face/yStW1TXF5s7Tbtu9KjIZEaWl6HL.jpg",
+      "age": "13+",
+      "badge": "Top 10",
+      "genres": [
+        "Anime"
+      ],
+      "trailer": "https://www.youtube.com/embed/5pTcio2hTSw",
+      "description": "a fantasy adventure directed by Makoto Shinkai about a 17-year-old girl named Suzume Iwato who lives in Kyushu, Japan. She meets a young man searching for doors and discovers a magical, weathered door in the ruins of a mountain. After inadvertently opening it, she and the young man, Souta Munakata, travel across Japan to close doors that release supernatural disaster. "
+    },
+    {
+      "id": 3,
+      "title": "Happiness",
+      "image": "https://www.themoviedb.org/t/p/w1280/8EnkVJwDP2QSJqOKte9EUjYKu4C.jpg",
+      "age": "16+",
+      "badge": "Episode Baru",
+      "episodes": "1 Season",
+      "genres": [
+        "Mystery"
+      ],
+      "trailer": "https://www.youtube.com/embed/gqhUlldiLEo",
+      "description": "A deadly outbreak traps residents inside an apartment complex under military lockdown."
+    },
+    {
+      "id": 4,
+      "title": "Don't Look Up",
+      "image": "https://www.themoviedb.org/t/p/w1280/th4E1yqsE8DGpAseLiUrI60Hf8V.jpg",
+      "age": "18+",
+      "genres": [
+        "Adventure"
+      ],
+      "trailer": "https://www.youtube.com/embed/RbIxYm3mKzI",
+      "description": "Two low-level astronomers must go on a giant media tour to warn mankind of an approaching comet that will destroy planet Earth."
+    },
+    {
+      "id": 5,
+      "title": "My Hero Academia",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_face/phuYuzqWW9ru8EA3HVjE9W2Rr3M.jpg",
+      "age": "13+",
+      "badge": "Top 10",
+      "genres": [
+        "Anime"
+      ],
+      "trailer": "https://www.youtube.com/embed/FwE87GX3dEc",
+      "description": "IIzuku Midoriya, a boy born without powers (Quirks) in a world where 80% of humanity has them. After being scouted by the top hero, All Might, and inheriting his powers, Midoriya enrolls in U.A. High School to become a professional hero while fighting against villains"
+    }
+  ],
+  "trendingMovies": [
+    {
+      "id": 1,
+      "title": "My Hero Academia",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_face/phuYuzqWW9ru8EA3HVjE9W2Rr3M.jpg",
+      "age": "13+",
+      "badge": "Top 10",
+      "genres": [
+        "Anime"
+      ],
+      "trailer": "https://www.youtube.com/embed/FwE87GX3dEc",
+      "description": "Izuku Midoriya, a boy born without powers (Quirks) in a world where 80% of humanity has them. After being scouted by the top hero, All Might, and inheriting his powers, Midoriya enrolls in U.A. High School to become a professional hero while fighting against villains"
+    },
+    {
+      "id": 2,
+      "title": "Sonic 2",
+      "image": "https://www.themoviedb.org/t/p/w1280/8E7mIpEpSATxX5JEuw55GYx9hfk.jpg",
+      "age": "12+",
+      "badge": "Episode Baru",
+      "genres": [
+        "Family"
+      ],
+      "trailer": "https://www.youtube.com/embed/G5kzUpWAusI",
+      "description": "After settling in Green Hills, Sonic is eager to prove that he has what it takes to be a true hero. His test comes when Dr. Robotnik returns with a new partner, Knuckles, in search of a mystical emerald that has the power to destroy civilizations. Sonic teams up with his own sidekick, Tails, and together they embark on a globe-trotting journey to find the emerald before it falls into the wrong hands."
+    },
+    {
+      "id": 3,
+      "title": "Antman 2 Quantumania",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_face/qnqGbB22YJ7dSs4o6M7exTpNxPz.jpg",
+      "age": "13+",
+      "badge": "Top 10",
+      "genres": [
+        "Superhero"
+      ],
+      "trailer": "https://www.youtube.com/embed/5WfTEZJnv_8",
+      "description": "Scott Lang is grappling with the consequences of his choices as both a superhero and a father. Approached by Hope van Dyne and Dr. Hank Pym, Lang must once again don the Ant-Man suit and fight alongside the Wasp. The urgent mission soon leads to secret revelations from the past as the dynamic duo finds itself in an epic battle against a powerful new enemy."
+    },
+    {
+      "id": 4,
+      "title": "Baymax",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_face/muzgYvvFniQnwiTdAvfMCEkHsT4.jpg",
+      "age": "13+",
+      "badge": "13+",
+      "genres": [
+        "Family"
+      ],
+      "trailer": "https://www.youtube.com/embed/lcYPrMk12zw",
+      "description": "Robotics prodigy Hiro lives in the city of San Fransokyo. Next to his older brother, Tadashi, Hiro's closest companion is Baymax, a robot whose sole purpose is to take care of people. When a devastating turn of events throws Hiro into the middle of a dangerous plot, he transforms Baymax and his other friends, Go Go Tamago, Wasabi, Honey Lemon and Fred into a band of high-tech heroes."
+    },
+    {
+      "id": 5,
+      "title": "Spiderman Across The Spider Verse",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_face/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+      "age": "13+",
+      "badge": "Top 10",
+      "genres": [
+        "Superhero"
+      ],
+      "trailer": "https://www.youtube.com/embed/cqGjhVJWtEg",
+      "description": "After reuniting with Gwen Stacy, Brooklyn's full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters a team of Spider-People charged with protecting its very existence. However, when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders. He must soon redefine what it means to be a hero so he can save the people he loves most."
+    }
+  ],
+  "newRelease": [
+    {
+      "id": 1,
+      "title": "Baymax",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_face/muzgYvvFniQnwiTdAvfMCEkHsT4.jpg",
+      "age": "13+",
+      "badge": "13+",
+      "genres": [
+        "Family"
+      ],
+      "trailer": "https://www.youtube.com/embed/lcYPrMk12zw",
+      "description": "Robotics prodigy Hiro lives in the city of San Fransokyo. Next to his older brother, Tadashi, Hiro's closest companion is Baymax, a robot whose sole purpose is to take care of people. When a devastating turn of events throws Hiro into the middle of a dangerous plot, he transforms Baymax and his other friends, Go Go Tamago, Wasabi, Honey Lemon and Fred into a band of high-tech heroes."
+    },
+    {
+      "id": 2,
+      "title": "Ted Lasso",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_face/5fhZdwP1DVJ0FyVH6vrFdHwpXIn.jpg",
+      "badge": "Baru",
+      "age": "13+",
+      "genres": [
+        "Comedy"
+      ],
+      "trailer": "https://www.youtube.com/embed/3u7EIiohs6U",
+      "description": "Aa sports comedy-drama series about an American college football coach who is unexpectedly hired to manage a professional English Premier League soccer team, AFC Richmond. He has no experience in association football (soccer), which leads many to doubt his capabilities. "
+    },
+    {
+      "id": 3,
+      "title": "Duty After School",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_face/vtokuvfqLbfJaSCW6EWhWtrmz2s.jpg",
+      "age": "13+",
+      "genres": [
+        "Adventure"
+      ],
+      "trailer": "https://www.youtube.com/embed/U0MOoyI7pIM",
+      "description": "a South Korean sci-fi thriller where high school seniors are drafted into a military reserve force to fight bizarre alien creatures invading Earth. Instead of preparing for college entrance exams, students from Class 3-2 at Sungjin High School are forced to undergo training and battle for survival. Led by Platoon Leader Lee Choon-Ho, the students trade books for guns in a desperate fight against the extraterrestrial threat. "
+    },
+    {
+      "id": 4,
+      "title": "M3gan",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_face/d9nBoowhjiiYc4FBNtQkPY7c11H.jpg",
+      "age": "13+",
+      "badge": "Baru",
+      "genres": [
+        "Thriller"
+      ],
+      "trailer": "https://www.youtube.com/embed/BRb4U99OU80",
+      "description": " M3GANis a marvel of artificial intelligence, a lifelike doll that's programmed to be a child's greatest companion and a parent's greatest ally. Designed by Gemma, a brilliant roboticist, M3GAN can listen, watch and learn as it plays the role of friend and teacher, playmate and protector. When Gemma becomes the unexpected caretaker of her 8-year-old niece, she decides to give the girl an M3GAN prototype, a decision that leads to unimaginable consequences."
+    },
+    {
+      "id": 5,
+      "title": "Jurassic World Dominion",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_face/jbAvCACjLf1ZG0unB2tdmx5HAf1.jpg",
+      "age": "18+",
+      "badge": "Top 10",
+      "genres": [
+        "Adventure"
+      ],
+      "trailer": "https://www.youtube.com/embed/fb5ELWi-ekk",
+      "description": "Four years after the destruction of Isla Nublar, dinosaurs now live and hunt alongside humans all over the world. This fragile balance will reshape the future and determine, once and for all, whether human beings are to remain the apex predators on a planet they now share with history's most fearsome creatures."
+    }
+  ]
+}

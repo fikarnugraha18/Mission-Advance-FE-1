@@ -1,0 +1,59 @@
+.movie-row {
+  margin-top: 40px;
+  width: 100%;
+  padding-left: 80px;
+  padding-right: 80px;
+  box-sizing: border-box;
+}
+
+.movie-row-title {
+  font-family: "Lato";
+  font-size: 22px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.movie-row-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.movie-row-container {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 15px;
+  width: 100%;
+}
+
+.movie-row-container::-webkit-scrollbar {
+  display: none;
+}
+
+.slide-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.slide-btn.left {
+  left: -10px;
+}
+
+.slide-btn.right {
+  right: -10px;
+}
+
+.slide-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
